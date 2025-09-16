@@ -1,0 +1,52 @@
+.hover-lift {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.hover-lift:hover {
+  transform: translateY(-2px);
+}
+.sidebar-transition {
+  transition: transform 0.3s ease-in-out;
+}
+.fade-in {
+  animation: fadeIn 0.3s ease-in;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.video-card {
+  transition: all 0.3s ease;
+}
+.video-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+.upload-area {
+  border: 2px dashed #d1d5db;
+  transition: all 0.3s ease;
+}
+.upload-area.dragover {
+  border-color: #3b82f6;
+  background-color: #eff6ff;
+}
+.video-preview {
+  max-width: 100%;
+  max-height: 200px;
+}
+.source-option {
+  transition: all 0.3s ease;
+}
+.source-option.active {
+  border-color: #3b82f6;
+  background-color: #eff6ff;
+}
+.featured-badge {
+  background: linear-gradient(45deg, #f59e0b, #f97316);
+}
+

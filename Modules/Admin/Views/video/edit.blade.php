@@ -1,0 +1,1 @@
+@include('Admin::video.create')

@@ -1,0 +1,173 @@
+/* Stock Chart Styles */
+.stock-chart-container {
+    position: relative;
+    overflow: hidden;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+        0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.stock-chart-header {
+    background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+    color: white;
+    padding: 1rem 1.5rem;
+}
+
+.stock-chart-iframe {
+    width: 100%;
+    height: 500px;
+    border: none;
+    background: white;
+}
+
+.stock-chart-loading {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+}
+
+.stock-chart-footer {
+    background: #f9fafb;
+    border-top: 1px solid #e5e7eb;
+    padding: 1rem 1.5rem;
+}
+
+.stock-type-badge {
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.stock-type-vietnam {
+    background-color: #dc2626;
+    color: white;
+}
+
+.stock-type-global {
+    background-color: #3b82f6;
+    color: white;
+}
+
+.stock-type-crypto {
+    background-color: #059669;
+    color: white;
+}
+
+.stock-type-commodity {
+    background-color: #d97706;
+    color: white;
+}
+
+/* Chart controls */
+.chart-controls {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.chart-control-btn {
+    display: flex;
+    align-items: center;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: all 0.2s;
+    cursor: pointer;
+    border: none;
+    background: transparent;
+}
+
+.chart-control-btn:hover {
+    background-color: #e5e7eb;
+}
+
+.chart-control-btn i {
+    margin-right: 0.5rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .stock-chart-iframe {
+        height: 400px;
+    }
+
+    .stock-chart-header {
+        padding: 0.75rem 1rem;
+    }
+
+    .stock-chart-footer {
+        padding: 0.75rem 1rem;
+    }
+
+    .chart-controls {
+        flex-direction: column;
+        gap: 0.5rem;
+        align-items: stretch;
+    }
+
+    .chart-control-btn {
+        justify-content: center;
+    }
+}
+
+/* Loading animation */
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.animate-spin {
+    animation: spin 1s linear infinite;
+}
+
+/* Fullscreen styles */
+.stock-chart-container:fullscreen {
+    background: white;
+    padding: 1rem;
+}
+
+.stock-chart-container:fullscreen .stock-chart-iframe {
+    height: calc(100vh - 200px);
+}
+
+/* Info box styles */
+.stock-info-box {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin-top: 1rem;
+}
+
+.stock-info-box h4 {
+    color: #1e40af;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.stock-info-box ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.stock-info-box li {
+    padding: 0.25rem 0;
+    font-size: 0.875rem;
+    color: #374151;
+}
+
+.stock-info-box strong {
+    color: #1e40af;
+}

@@ -1,0 +1,146 @@
+/* Custom CSS for smooth transitions */
+.sidebar {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.main-content {
+  transition: margin-left 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nav-text {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.sidebar-collapsed .nav-text {
+  opacity: 0;
+  transform: translateX(-10px);
+}
+
+.sidebar-collapsed .nav-item {
+  justify-content: center;
+}
+
+.sidebar-collapsed .nav-item .nav-text {
+  display: none;
+}
+
+.sidebar-collapsed .sidebar-header-text {
+  opacity: 0;
+  transform: translateX(-10px);
+}
+
+/* Mobile overlay */
+.mobile-overlay {
+  backdrop-filter: blur(4px);
+}
+
+/* Form animations */
+.form-group {
+  transition: all 0.3s ease;
+}
+
+.form-group:focus-within {
+  transform: translateY(-2px);
+}
+
+/* File upload area */
+.upload-area {
+  transition: all 0.3s ease;
+}
+
+.upload-area:hover {
+  border-color: #3b82f6;
+  background-color: #eff6ff;
+}
+
+.upload-area.dragover {
+  border-color: #3b82f6;
+  background-color: #dbeafe;
+  transform: scale(1.02);
+}
+
+/* Content section animations */
+.content-section {
+  transition: all 0.3s ease;
+}
+
+.content-section:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Drag handle */
+.drag-handle {
+  cursor: grab;
+}
+
+.drag-handle:active {
+  cursor: grabbing;
+}
+
+/* Sortable ghost */
+.sortable-ghost {
+  opacity: 0.4;
+}
+
+/* Tag dropdown */
+.tag-dropdown {
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+/* Notification animation */
+.notification {
+  animation: slideInRight 0.3s ease-out;
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.notification.hide {
+  animation: slideOutRight 0.3s ease-in forwards;
+}
+
+@keyframes slideOutRight {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+
+  to {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+
+/* Character counter colors */
+.char-warning {
+  color: #f59e0b;
+}
+
+.char-danger {
+  color: #ef4444;
+}
+
+/* Preview mode styles */
+.preview-mode {
+  background: #f8fafc;
+  border: 2px dashed #cbd5e1;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+/* Sticky header */
+.sticky-header {
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.9);
+}
